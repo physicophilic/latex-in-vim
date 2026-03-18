@@ -1,3 +1,11 @@
 experiment	mutated_section	haiku_citation_score	sonnet_correctness	sonnet_clarity	tokens_used	score	kept	sonnet_reasoning
 1	[2]	0.95	true	0.88	19102	0.047886	true	Derivation correct; Beltrami step skips intermediate algebra; citations lack descriptions of what each source contributes
 2	[1]	0.95	true	0.82	19717	0.044889	false	Derivation correct; Step 3 doesn't explain how z_*=ell/2 follows from boundary conditions; score below exp1 best
+3	[3]	0.95	true	0.91	23000	0.040435	false	All 4 verification checks passed; sympy crash on acosh/Piecewise added tokens; section [2] needs to justify x=x(z) parameterization non-singularity
+4	[2]	1.0	true	0.91	15206	0.062806	true	Trig substitution z=(ell/2)sin(t) eliminated sympy Piecewise issue; clean 1-tool-call run; parameterization justification improved; still weakest in derivation step detail
+5	[2]	1.0	true	0.82	17272	0.052683	false	Embedded sympy recipe increased tokens and verbosity; clarity dropped to 0.82; trig-sub still works but over-specified instructions bloat output
+6	[2]	1.0	true	0.82	14414	0.063135	true	Concise instructions reduced tokens to 14414; 1 tool call; csc(t) derivation still terse but correct; weakest now presentation format [4]
+7	[4]	0.95	true	0.91	15344	0.060567	false	Explicit tan-limit step improved but extra tokens from 2-tool-call run hurt score; weakest now [3] verification section
+8	[3]	1.0	true	0.72	18360	0.046850	false	sympy.simplify verification step added too much overhead; 4 tool calls, tokens jumped from 14414 to 18360; weakest still [4]
+9	[4]	1.0	true	0.72	19352	0.044440	false	Adding 'stating what sets c/3' to [4] increased verbosity; model added 4th citation and detailed steps; tokens 19352; weakest still [4]
+10	[2]	0.95	true	0.72	18258	0.045730	false	Merging steps 5+6 in [2] did not reduce tokens; model still verbose; score below exp6 best; weakest still [4]
