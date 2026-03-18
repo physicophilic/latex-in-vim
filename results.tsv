@@ -1,0 +1,3 @@
+experiment	mutated_section	haiku_citation_score	sonnet_correctness	sonnet_clarity	tokens_used	score	kept	sonnet_reasoning
+1	[2]	0.95	true	0.88	19102	0.047886	true	Derivation correct; Beltrami step skips intermediate algebra; citations lack descriptions of what each source contributes
+2	[1]	0.95	true	0.82	19717	0.044889	false	Derivation correct; Step 3 doesn't explain how z_*=ell/2 follows from boundary conditions; score below exp1 best
